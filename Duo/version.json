@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.5",
+  "versionCode": 6,
+  "versionName": "1.6",
   "apk": "Duo.apk",
-  "sha256": "e2136ac7f0132f87733b3d134b222a8813390867cb39d52ce39e24575b2b20f5",
-  "notes": "Automatic updates."
+  "sha256": "54bef730ae1144f359391d4041f42526ab41449c42329e73240dfe699c0defc6",
+  "notes": "Rotate the map with two fingers. Tap the compass to face north again."
 }
