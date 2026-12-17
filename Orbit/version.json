@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.8",
+  "versionCode": 9,
+  "versionName": "1.9",
   "apk": "Orbit.apk",
-  "sha256": "9dae8333884c9f36d8c62f84457e32f55a22f8c5906b7ae24d07856e3b94ae39",
-  "notes": "Sharp new map: crisp streets and labels at any zoom."
+  "sha256": "3215b96ffd50032788af6ede8d94e63c81fbc658aae13eef1cb23a2fdd08db99",
+  "notes": "Smaller download (about 6 MB)."
 }
