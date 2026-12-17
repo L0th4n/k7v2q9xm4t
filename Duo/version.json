@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.6",
-  "apk": "Duo.apk",
-  "sha256": "54bef730ae1144f359391d4041f42526ab41449c42329e73240dfe699c0defc6",
-  "notes": "Rotate the map with two fingers. Tap the compass to face north again."
+  "versionCode": 7,
+  "versionName": "1.7",
+  "apk": "https://raw.githubusercontent.com/L0th4n/k7v2q9xm4t/main/Orbit/Orbit.apk",
+  "sha256": "ee3a04af9ac9bbf7e88d3fe04f58ff0b563659909896ebb3e60195bc2d4ffbf5",
+  "notes": "Now called Orbit. Groups: share one code with as many people as you like. Your pin shows which way you're facing."
 }
