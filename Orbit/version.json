@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.14",
+  "versionCode": 15,
+  "versionName": "1.15",
   "apk": "Orbit.apk",
-  "sha256": "65020c4673d0b8d4b7958c19166d16b2ab83bb9bd527cfd28314158c82d19629",
-  "notes": "Shows clearly when someone's location is off. \"Here for\u2026\" shows how long someone's been at a spot. Check for updates in the Me tab."
+  "sha256": "0866cd589967db159fe0b34dc8441ae3b59e49c222f31d7d88757ba5c222f025",
+  "notes": "Your direction is now a Google-Maps-style blue beam."
 }
