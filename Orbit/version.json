@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.18",
+  "versionCode": 19,
+  "versionName": "1.19",
   "apk": "Orbit.apk",
-  "sha256": "6ff617fa72035691ba3e10a686d8cf2cc2957206c343a5563f058eed85badbf3",
-  "notes": "Much higher message limits, so locations stop freezing (update both phones). \"Here for\" now shows in a bubble."
+  "sha256": "4e7cdce717cae7e64237cb7b52d0f989008cc4bb3181b31807f6cf1840248563",
+  "notes": "Smooth live tracking: updates every 2 seconds while moving and someone is watching. Uses less battery when nobody is watching."
 }
