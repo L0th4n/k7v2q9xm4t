@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.19",
+  "versionCode": 20,
+  "versionName": "1.20",
   "apk": "Orbit.apk",
-  "sha256": "4e7cdce717cae7e64237cb7b52d0f989008cc4bb3181b31807f6cf1840248563",
-  "notes": "Smooth live tracking: updates every 2 seconds while moving and someone is watching. Uses less battery when nobody is watching."
+  "sha256": "97aa483428641071cedd73a115ca1a0b2dc45887bb7424a79361651943bdf15c",
+  "notes": "Groups: be in several groups, see everyone with \"All\", approve who joins. Every message is now signed."
 }
