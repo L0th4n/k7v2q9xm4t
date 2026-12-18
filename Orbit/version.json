@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.12",
+  "versionCode": 13,
+  "versionName": "1.13",
   "apk": "Orbit.apk",
-  "sha256": "905db208a11003bffce635ee245c834bf53ddc67e54c22998dffde49d3568595",
-  "notes": "The map no longer jumps back to people while you look around. Readable dark map. Uses far fewer messages, so locations keep updating."
+  "sha256": "c0af0f04dc917b10017ea21774417e7f242904f8540b953ce6bc119d4afaa883",
+  "notes": "New look: tabs at the bottom, a tap-to-explain lock, and places you draw with your finger. Delete places from the Places tab. Your own dot now moves live while Orbit is open."
 }
