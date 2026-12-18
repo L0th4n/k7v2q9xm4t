@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.15",
+  "versionCode": 16,
+  "versionName": "1.16",
   "apk": "Orbit.apk",
-  "sha256": "0866cd589967db159fe0b34dc8441ae3b59e49c222f31d7d88757ba5c222f025",
-  "notes": "Your direction is now a Google-Maps-style blue beam."
+  "sha256": "ee3351308e2ce9f4e7ec830e2090e2d6eaf03f9109a25b3718598c9bacf4d633",
+  "notes": "Smaller direction beam that shrinks when you zoom out."
 }
