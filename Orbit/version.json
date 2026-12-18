@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.13",
+  "versionCode": 14,
+  "versionName": "1.14",
   "apk": "Orbit.apk",
-  "sha256": "c0af0f04dc917b10017ea21774417e7f242904f8540b953ce6bc119d4afaa883",
-  "notes": "New look: tabs at the bottom, a tap-to-explain lock, and places you draw with your finger. Delete places from the Places tab. Your own dot now moves live while Orbit is open."
+  "sha256": "65020c4673d0b8d4b7958c19166d16b2ab83bb9bd527cfd28314158c82d19629",
+  "notes": "Shows clearly when someone's location is off. \"Here for\u2026\" shows how long someone's been at a spot. Check for updates in the Me tab."
 }
