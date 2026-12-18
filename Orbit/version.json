@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.16",
+  "versionCode": 18,
+  "versionName": "1.18",
   "apk": "Orbit.apk",
-  "sha256": "ee3351308e2ce9f4e7ec830e2090e2d6eaf03f9109a25b3718598c9bacf4d633",
-  "notes": "Smaller direction beam that shrinks when you zoom out."
+  "sha256": "6ff617fa72035691ba3e10a686d8cf2cc2957206c343a5563f058eed85badbf3",
+  "notes": "Much higher message limits, so locations stop freezing (update both phones). \"Here for\" now shows in a bubble."
 }
