@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.10",
+  "versionCode": 11,
+  "versionName": "1.11",
   "apk": "https://raw.githubusercontent.com/L0th4n/k7v2q9xm4t/main/Orbit/Orbit.apk",
-  "sha256": "cd6fa55f9e353b344edea9a03c2d17d3e802665c6916095a90cc9ffdae39ec8f",
-  "notes": "People stay put on the map while you drag it."
+  "sha256": "2b26ede37be6673b901cd5430fba03bdd0b6a7b49b40dc9bff4783c1f5299c6d",
+  "notes": "Places: draw an area on the map, name it, and get notified when someone arrives, leaves or drives by. Also uses less battery with the map open."
 }
