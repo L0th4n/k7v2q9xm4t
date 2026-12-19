@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.21",
+  "versionCode": 22,
+  "versionName": "1.22",
   "apk": "Orbit.apk",
-  "sha256": "5018a9f71bfebc72af0c65bee5fd027a4c37c69bfd84168a539ed12cf4661f5e",
-  "notes": "One-time invites with QR codes. Shows \"No GPS signal\" instead of an old location. Much less battery: GPS only runs while you move. Dark map shows shop names."
+  "sha256": "1063bcf9663c855482ab29dcdd89fb8495621339586aa3ae1dd0af17b113a399",
+  "notes": "Map credits moved to a small icon on the left. Includes 1.21: one-time invites with QR codes, \"No GPS signal\", GPS only while moving."
 }
