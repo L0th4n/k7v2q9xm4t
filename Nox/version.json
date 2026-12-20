@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "0.9",
-  "apk": "Nox.apk",
-  "sha256": "dc14e08fa8f1d99bee1fe1b6c123a884b800aec2d7f63267c9a3ec803c3a3b41",
-  "notes": "Nox updates itself from here from now on. Settings filled from the full Android menu list, apps in windows, Brave as browser, day widget, taskbar previews and Close, Files installs apps and opens archives."
+ "versionCode": 19,
+ "versionName": "0.9.1",
+ "apk": "Nox.apk",
+ "sha256": "c41dbdcc78b78a00c5f9b1565c58d50186f478d2d964a66b9d1eb308d8657a6f",
+ "notes": "“Do it for me” now turns on wireless debugging by itself, and setup errors stay on screen."
 }
