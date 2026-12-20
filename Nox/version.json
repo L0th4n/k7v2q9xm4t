@@ -1,7 +1,0 @@
-{
-  "versionCode": 18,
-  "versionName": "0.9",
-  "apk": "Nox.apk",
-  "sha256": "dc14e08fa8f1d99bee1fe1b6c123a884b800aec2d7f63267c9a3ec803c3a3b41",
-  "notes": "Auto-update from here. Settings filled from the full Android menu list, apps in windows, Brave as browser, day widget, taskbar previews and Close, Files installs apps and opens archives."
-}
